@@ -1,7 +1,13 @@
 Here are the user stories that outline the critical paths through the Raive project:
 
 ## User Registration
-As a non-user, when I visit the landing page I am prompted to sign in or register either manually or with Facebook to become a user.
+```
+Scenario: I wish to become a user
+  Given I am not yet a user
+  When I visit the landing page
+  And I am prompted to register either manually or with Facebook
+  Then I become a user.
+```
 ## User Sign In
 As a registered user, I am prompted to sign in upon hitting the landing page. After a successful sign in, I am redirected to my home page.
 
